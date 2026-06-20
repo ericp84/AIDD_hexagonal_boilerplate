@@ -16,6 +16,7 @@ Le métier est le centre de l'application et n'a aucune dépendance externe.
 | Langage Ubiquitaire | `docs/01_domain_ubiquitous.md` |
 | État d'avancement | `progress.md` |
 | Specs des features | `docs/features/` |
+| Décisions techniques (ADR) | `docs/adr/` |
 
 ## Début de session
 
